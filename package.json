@@ -1,0 +1,13 @@
+{
+  "name": "titanic-stats",
+  "version": "0.0.1",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "edward",
+  "license": "ISC",
+  "description": "Titanic stats"
+}
